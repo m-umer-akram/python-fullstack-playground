@@ -1,0 +1,5 @@
+# This is a comment. List your dependencies with precise versions.
+# Core library
+SQLAlchemy==2.0.43
+# This is the DB API adapter for SQLite. It's included with Python, so we don't need to add it.
+# But for Postgres, we will need psycopg2-binary.
